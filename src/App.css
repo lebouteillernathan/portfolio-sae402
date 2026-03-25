@@ -1,0 +1,13 @@
+/* src/App.css */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none; /* TRÈS IMPORTANT : on enlève la limite de 1280px */
+  text-align: left;
+}
+
+section {
+  width: 100%;
+  padding: 60px 10%; /* Tes sections respireront mais seront bien larges */
+}
